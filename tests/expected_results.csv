@@ -1,0 +1,8 @@
+scenario_id,level,record_id,settlement_status,reconciliation_status,exception_reason,resolution_status,expected_net_xaf,actual_bank_xaf,variance_xaf
+S01,batch,BAT-S01,settled,matched,,,9800,9800,0
+S02,batch,BAT-S02,settled,matched,,,24500,24500,0
+S03,sale,SAL-S03-1,pending,exception,missing_settlement,open,14700,0,-14700
+S04,batch,BAT-S04,settled,matched,,,4900,4900,0
+S05,batch,BAT-S05,,exception,short_settlement,open,98000,97900,-100
+S06,batch,BAT-S06,settled,matched,,,5880,5880,0
+S07,sale,SAL-S07-1,pending,pending,,,7840,,

@@ -1,0 +1,10 @@
+{
+  "seed": 20261229,
+  "total_sales": 100,
+  "as_of_date": "2026-12-23",
+  "merchant_id": "MER-001",
+  "provider_id": "MOMO-SIM",
+  "currency": "XAF",
+  "fee_rate": "0.02",
+  "settlement_delay_days": 2
+}
